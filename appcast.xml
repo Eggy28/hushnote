@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Hushnote</title>
+    <link>https://eggy28.github.io/hushnote/</link>
+    <language>en</language>
+    <item>
+      <title>Hushnote 1.0.1</title>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Hushnote now updates itself: new versions are offered automatically (Hushnote › Check for Updates…)</li><li>Help menu links to the website, privacy policy and support</li><li>Contact Support opens an email with your app and macOS versions filled in</li></ul>]]></description>
+      <enclosure url="https://github.com/Eggy28/hushnote/releases/download/v1.0.1/Hushnote-1.0.1.dmg" sparkle:edSignature="yTCCENTp+nuUL8z75kneqdoGOwVA3b5eKStjzdsMb+DWfyS88FWngfOCEPyDn5mrhZtdsYjIoLsgsxNt7AFfAA==" length="4336558" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
