@@ -5,6 +5,15 @@
     <link>https://eggy28.github.io/hushnote/</link>
     <language>en</language>
     <item>
+      <title>Hushnote 1.0.2</title>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Fixed: the window could go blank after stopping a recording when no call audio was heard. Your recordings were always saved; they now show straight away.</li></ul>]]></description>
+      <enclosure url="https://github.com/Eggy28/hushnote/releases/download/v1.0.2/Hushnote-1.0.2.dmg" sparkle:edSignature="LC+wLlQDMf7j5k4GaclFAx7ml6P/97sN491RGe1sKjuui5J6MOeVaEbCVaxWxg28VHRpvIdSeQuGdqbxROpRBA==" length="4349533" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Hushnote 1.0.1</title>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
